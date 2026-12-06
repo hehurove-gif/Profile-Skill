@@ -7,6 +7,8 @@
 - Sirve para formular preguntas y adaptar cómo explicar la idea. No predice uso ni compra y no cambia el dictamen por sí sola.
 - Un rasgo depende del contexto. No etiquetes a nadie por una sola conducta. No son diagnósticos.
 - Registra de cada rasgo: quién lo dijo, en qué situación y con qué ejemplo.
+- Si la persona es real y cercana, usa un alias o su rol ("mi prima"), no su nombre completo, y no la busques en la web.
+- Los rasgos que el autor aplica a otra persona son su opinión, no hechos. Márcalos como "según el autor".
 
 ## MBTI declarado: preguntas según cada letra
 

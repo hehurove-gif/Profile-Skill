@@ -43,6 +43,7 @@ Etiqueta cada uno:
 No inventes fuentes, cifras ni personas. Un hueco honesto sirve más que un perfil adornado.
 La conducta pasada pesa más que la intención declarada, y un elogio no es demanda. La ocupación o la personalidad no prueban interés.
 Revisa también si los públicos se necesitan o se estorban entre sí.
+Si tras buscar quedan menos de 2 perfiles no previstos, o piden "¿a quién más?", lee `references/lentes-de-perfil.md`.
 
 ## 4. Supuestos peligrosos
 
