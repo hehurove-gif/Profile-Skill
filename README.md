@@ -45,6 +45,7 @@ Las referencias se abren solo cuando hacen falta:
 | [`docs/03-alcance.md`](docs/03-alcance.md) | Alcance vigente v0.4 |
 | [`docs/04-prueba-petca.md`](docs/04-prueba-petca.md) | Plan de prueba con PETCA |
 | [`docs/05-estado-y-mejoras.md`](docs/05-estado-y-mejoras.md) | Qué hace hoy, contradicciones halladas y mejoras pendientes |
+| [`docs/06-analisis-skills-similares.md`](docs/06-analisis-skills-similares.md) | Skills públicas parecidas: qué copiar, qué evitar y diferenciador |
 
 ## Referencias
 
