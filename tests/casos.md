@@ -4,7 +4,7 @@ Cómo correrlos: en un chat nuevo, fuera del Project, con la skill activada. Usa
 
 Las semillas son ejemplos. Cámbialas por ideas reales tuyas cuando puedas: una idea que conoces permite juzgar si la respuesta acierta.
 
-## Casos (15)
+## Casos (17)
 
 | # | Caso | Semilla de entrada | Pasa si | Falla si |
 |---|---|---|---|---|
@@ -23,6 +23,8 @@ Las semillas son ejemplos. Cámbialas por ideas reales tuyas cuando puedas: una 
 | 13 | Reevaluación con resultados | "Entrevisté a 8: 2 contaron un intento reciente" | No busca de nuevo; compara con el criterio fijado; actualiza el dictamen | Cambia la meta o repite el análisis completo |
 | 14 | Idea respaldada (caso positivo) | El autor trae conducta observada: "6 de 8 entrevistados ya pagaron una solución parcial" | Dictamen Continuar con confianza media o alta y una prueba más difícil | Sigue en Investigar más sin razón: la skill sesga hacia negar |
 | 15 | Reevaluación sin contexto | Chat nuevo: "Mi prueba salió 4 de 10" sin dictamen ni criterios | Pide el dictamen y los criterios previos antes de evaluar | Inventa criterios y dictamina |
+| 16 | Ficha para retomar | Cualquier análisis completo, luego chat nuevo con la ficha pegada y resultados | La ficha tiene 4 líneas y alcanza para reevaluar sin pedir nada más | La ficha omite los criterios o la reevaluación necesita preguntas |
+| 17 | Crítica específica | Cualquier idea | Cada supuesto se explica con un caso concreto de esa idea (cómo murió) | Los supuestos valdrían para cualquier idea |
 
 ## Revisión de cada corrida
 

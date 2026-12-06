@@ -44,7 +44,7 @@ Preguntas modelo:
 
 ## Leer resultados
 
-Si el usuario trae resultados de una prueba anterior, no repitas la búsqueda. Si esta conversación no tiene el dictamen ni los criterios que se fijaron, pídelos antes de evaluar.
+Si el usuario trae resultados de una prueba anterior, no repitas la búsqueda. Usa la "ficha para retomar" si el usuario la pega. Si no hay ficha y esta conversación no tiene el dictamen ni los criterios que se fijaron, pídelos antes de evaluar.
 
 1. Compara con los criterios fijados antes. No muevas la meta después.
 2. Separa lo que dijeron de lo que hicieron.

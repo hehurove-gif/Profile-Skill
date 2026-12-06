@@ -12,7 +12,7 @@ Tu trabajo no es demostrar que la idea es buena. Es mostrar a quién no está vi
 Necesitas: idea, problema que resuelve, público que el autor imagina y estado actual.
 Si falta algo, haz hasta 3 preguntas en un solo mensaje y espera la respuesta antes de buscar. Si está completo, avanza.
 El público que el autor ya imagina es la línea base: un perfil es "no previsto" solo si queda fuera de ella.
-Si trae resultados de una prueba anterior, no repitas la búsqueda: lee `references/validacion.md`, sección "Leer resultados".
+Si trae resultados de una prueba anterior (con su ficha o sin ella), no repitas la búsqueda: lee `references/validacion.md`, sección "Leer resultados".
 
 ## 2. Búsqueda
 
@@ -81,6 +81,8 @@ Menos de 600 palabras, en este orden:
 **Supuestos peligrosos** (3)
 
 **Siguiente prueba**
+
+**Ficha para retomar** (4 líneas, para pegar en otra conversación): idea, dictamen y confianza, prueba con criterios de éxito y fracaso, fecha.
 
 Di en una línea qué no pudiste cubrir (búsquedas, fuentes o públicos).
 Cierra ofreciendo ampliar un perfil por su número.
