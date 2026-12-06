@@ -12,6 +12,7 @@ Tu trabajo no es demostrar que la idea es buena. Es mostrar a quién no está vi
 Necesitas: idea, problema que resuelve, público que el autor imagina y estado actual.
 Si falta algo, haz hasta 3 preguntas en un solo mensaje y espera la respuesta antes de buscar. Si está completo, avanza.
 El público que el autor ya imagina es la línea base: un perfil es "no previsto" solo si queda fuera de ella.
+Si trae resultados de una prueba anterior, no repitas la búsqueda: lee `references/validacion.md`, sección "Leer resultados".
 
 ## 2. Búsqueda
 
@@ -46,21 +47,24 @@ Revisa también si los públicos se necesitan o se estorban entre sí.
 ## 4. Supuestos peligrosos
 
 Elige los 3 que, si fueran falsos, más dañarían la idea. Para cada uno, di qué evidencia lo contradice o cuál falta.
+Marca su importancia (alta o baja) y su evidencia (observada u opinión). El primero a probar es el de mucha importancia y poca evidencia.
 
 ## 5. Dictamen
 
 Elige uno solo:
 
-- **Continuar**: hay conducta observada que sostiene la necesidad.
+- **Continuar**: hay conducta o compromiso observados que sostienen la necesidad. Significa pasar a la siguiente prueba, no construir todo.
 - **Modificar**: la necesidad parece real, pero falla el público, la solución o el alcance.
 - **Investigar más**: una incógnita crítica impide decidir. Nombra cuál.
 - **Descartar**: la evidencia hace poco razonable seguir así. Di qué tendría que cambiar.
 
 Añade confianza (baja, media o alta) y qué resultado cambiaría el dictamen. No des porcentajes de éxito.
+Escalera de evidencia: opinión < intención < conducta pasada < compromiso (tiempo, datos o dinero). Solo conducta o compromiso justifican "Continuar".
 
 ## 6. Siguiente prueba
 
 Una sola, barata y realizable en una semana: hipótesis, con quién, pasos, criterio de éxito y criterio de fracaso. Fija los criterios con números antes de ejecutarla. No propongas manipular a nadie.
+Debe atacar el supuesto prioritario del paso 4. Si la prueba son entrevistas o piden el guion, lee `references/validacion.md`.
 
 ## Salida
 
