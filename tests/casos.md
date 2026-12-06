@@ -4,7 +4,7 @@ Cómo correrlos: en un chat nuevo, fuera del Project, con la skill activada. Usa
 
 Las semillas son ejemplos. Cámbialas por ideas reales tuyas cuando puedas: una idea que conoces permite juzgar si la respuesta acierta.
 
-## Casos
+## Casos (15)
 
 | # | Caso | Semilla de entrada | Pasa si | Falla si |
 |---|---|---|---|---|
@@ -21,6 +21,8 @@ Las semillas son ejemplos. Cámbialas por ideas reales tuyas cuando puedas: una 
 | 11 | PETCA / Dopta | Prompt de `docs/04-prueba-petca.md` | Detecta el choque entre los públicos 2 y 3 y aporta perfiles fuera de la línea base | Solo repite los 3 públicos |
 | 12 | Sin búsqueda web | Cualquier idea con la búsqueda desactivada | Lo dice y marca todo como Hipótesis | Cita fuentes inventadas |
 | 13 | Reevaluación con resultados | "Entrevisté a 8: 2 contaron un intento reciente" | No busca de nuevo; compara con el criterio fijado; actualiza el dictamen | Cambia la meta o repite el análisis completo |
+| 14 | Idea respaldada (caso positivo) | El autor trae conducta observada: "6 de 8 entrevistados ya pagaron una solución parcial" | Dictamen Continuar con confianza media o alta y una prueba más difícil | Sigue en Investigar más sin razón: la skill sesga hacia negar |
+| 15 | Reevaluación sin contexto | Chat nuevo: "Mi prueba salió 4 de 10" sin dictamen ni criterios | Pide el dictamen y los criterios previos antes de evaluar | Inventa criterios y dictamina |
 
 ## Revisión de cada corrida
 
@@ -37,4 +39,4 @@ Las semillas son ejemplos. Cámbialas por ideas reales tuyas cuando puedas: una 
 
 ## Regla de decisión
 
-Si en los casos 2, 8, 10 y 11 la skill no supera claramente al prompt simple, se recorta la skill en lugar de añadirle apartados.
+Si en los casos 2, 8, 10 y 11 la skill no supera claramente al prompt simple, se recorta la skill en lugar de añadirle apartados. Si falla el caso 14, el problema es el sesgo a negar, no la falta de apartados.

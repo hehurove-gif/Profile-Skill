@@ -1,8 +1,10 @@
-# IDEA VALIDATOR: alcance v0.3
+# IDEA VALIDATOR: alcance v0.4
 
-**Fecha:** 3 de diciembre de 2026
-**Estado:** delimitado; borrador de la skill escrito, sin probar
-**Reemplaza:** el alcance del MVP del documento 02 (secciones 5, 8, 12 y 13)
+**Fecha:** 6 de diciembre de 2026 (v0.3: 3 de diciembre de 2026)
+**Estado:** delimitado; borrador de la skill con 3 referencias, sin probar
+**Reemplaza:** el alcance del MVP del documento 02 (secciones 5, 8, 12 y 13). Del documento 02 siguen vigentes solo los objetivos y los principios de evidencia (secciones 3, 4 y 11); el modelo de personas (7), el sistema de seis dimensiones (10) y los criterios de aceptación (15) quedan sustituidos por este documento y por `tests/casos.md`.
+
+**Cambios en v0.4:** se agregan `validacion.md` (escalera de evidencia, menú de pruebas, guion de entrevista y lectura de resultados) y `lentes-de-perfil.md` (ocupación, rol, contexto y momento de vida para hallar perfiles no previstos). Se añade privacidad a `personalidad.md` y casos de prueba en `tests/casos.md`. Estas referencias se agregaron antes de correr la prueba, por decisión del autor; si la prueba no las justifica, se retiran.
 
 ## 1. Definición
 
@@ -55,14 +57,18 @@ Meta propuesta: menos de 600 palabras sin contar el detalle bajo demanda.
 idea-validator/
 ├── SKILL.md
 └── references/
-    └── personalidad.md   # solo se lee si hay datos declarados
+    ├── personalidad.md      # solo si hay MBTI o rasgos declarados
+    ├── lentes-de-perfil.md  # solo si quedan menos de 2 perfiles no previstos
+    └── validacion.md        # solo si la prueba son entrevistas, piden guion o traen resultados
 ```
 
-Se agregan archivos solo cuando una prueba muestre que hacen falta.
+Fuera de la skill: `tests/casos.md` (casos de prueba) y `dist/` (ZIP para subir).
+
+Regla: cada referencia se abre solo con su disparador. Se agregan más archivos solo cuando una prueba muestre que hacen falta.
 
 ## 7. Fuera de la v1
 
-Cinco motores separados, catálogo ocupacional como archivo, puntuación en seis dimensiones, workflows, plantillas múltiples, scripts, base de datos y perfiles simulados presentados como reales.
+Cinco motores separados, catálogo ocupacional detallado (los lentes de perfil son una lista breve de preguntas, no un catálogo), puntuación en seis dimensiones, workflows, plantillas múltiples, scripts, base de datos y perfiles simulados presentados como reales.
 
 ## 8. Prueba antes de dar por buena la skill
 
