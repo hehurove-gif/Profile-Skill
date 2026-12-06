@@ -18,7 +18,7 @@ Si trae resultados de una prueba anterior, no repitas la búsqueda: lee `referen
 
 Presupuesto: 3 consultas web. Cuenta cada búsqueda y cada página abierta.
 
-1. Alternativas: qué se usa hoy, incluido el proceso manual, las redes sociales o no hacer nada.
+1. Alternativas: qué se usa hoy, incluido el proceso manual, las redes sociales o no hacer nada, y si alguien ya lo intentó y cerró.
 2. Quejas: dónde se atora la gente con este problema.
 3. Públicos no previstos: quién más lo vive o influye en él.
 
@@ -36,7 +36,7 @@ Si la conversación ya tiene búsquedas sobre esta idea, reutilízalas.
 
 Etiqueta cada uno:
 
-- **Web**: una fuente consultada muestra esa conducta o queja. Pon el enlace. Que la fuente hable del tema no basta.
+- **Web**: una fuente consultada muestra esa conducta o queja. Pon el enlace, el año y cuántas fuentes la respaldan. Que la fuente hable del tema no basta.
 - **Autor**: persona que el autor conoce y describió.
 - **Hipótesis**: sin respaldo.
 
@@ -48,6 +48,7 @@ Si tras buscar quedan menos de 2 perfiles no previstos, o piden "¿a quién más
 ## 4. Supuestos peligrosos
 
 Elige los 3 que, si fueran falsos, más dañarían la idea. Para cada uno, di qué evidencia lo contradice o cuál falta.
+Para cada uno, imagina que la idea ya murió y explica cómo murió. Si esa explicación valdría para cualquier idea, reescríbela con el caso concreto.
 Marca su importancia (alta o baja) y su evidencia (observada u opinión). El primero a probar es el de mucha importancia y poca evidencia.
 
 ## 5. Dictamen
@@ -81,7 +82,15 @@ Menos de 600 palabras, en este orden:
 
 **Siguiente prueba**
 
+Di en una línea qué no pudiste cubrir (búsquedas, fuentes o públicos).
 Cierra ofreciendo ampliar un perfil por su número.
+
+## Evita
+
+- Animar sin criterio o suavizar un dictamen negativo.
+- Críticas que valdrían para cualquier idea.
+- Pruebas que exigen construir durante semanas o meses.
+- Puntuaciones o porcentajes inventados.
 
 ## Detalle bajo demanda
 
