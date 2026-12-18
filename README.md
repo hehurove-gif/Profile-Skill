@@ -19,7 +19,7 @@ zip -r dist/idea-validator.zip idea-validator
 ## Cómo funciona
 
 1. Hace hasta 3 preguntas si falta información.
-2. Usa 3 consultas web (máximo 5).
+2. Usa normalmente 3 consultas web, con un máximo de 5.
 3. Entrega hasta 5 perfiles marcados como web, autor o hipótesis.
 4. Señala 3 supuestos peligrosos y marca cuál probar primero (mucha importancia, poca evidencia).
 5. Dictamina (continuar, modificar, investigar más o descartar) y propone una prueba que ataque ese supuesto.
